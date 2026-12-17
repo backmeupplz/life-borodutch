@@ -1,0 +1,489 @@
+{
+ "sections": [
+  {
+   "slug": "doubt-everything",
+   "part": 3,
+   "title": "Doubt everything",
+   "blurb": "Rational thinking starts with questioning what you hear, checking the sources behind it and noticing when the obvious answer is wrong.",
+   "points": [
+    {
+     "slug": "friction-stops-fatal-impulses",
+     "text": "Put small barriers between a dangerous impulse and the chance to act on it.",
+     "detail": "Suicidal urges are a peak state the psyche can't sustain for long, so a net or fence at the moment of impulse means the desire most likely passes. Fences cut suicides at the Empire State Building and Eiffel Tower to zero.",
+     "refs": [
+      696
+     ],
+     "page": 198
+    },
+    {
+     "slug": "obvious-isnt-always-correct",
+     "text": "Don't trust an answer just because it feels simple and obvious.",
+     "detail": "The brain grabs the easiest explanation to save energy, like imagining a bearded man in a cloud instead of understanding electromagnetism. Bridge nets seemed pointless yet worked.",
+     "refs": [],
+     "page": 205
+    },
+    {
+     "slug": "fact-check-cited-studies",
+     "text": "Check whether a cited study exists, what it found, and whether other studies agree.",
+     "detail": "In a university science seminar, articles from reputable outlets that cited studies and scientists fell apart under this kind of checking, including one claiming climate change isn't real.",
+     "refs": [
+      697
+     ],
+     "page": 199
+    },
+    {
+     "slug": "dig-when-facts-clash",
+     "text": "When reality contradicts your worldview, investigate instead of dismissing it.",
+     "detail": "Seeing Odessa welcome Saakashvili as a savior clashed with what Russian media had taught Nikita, so he searched and asked people from Ukraine and Georgia, and found he'd been fed propaganda.",
+     "refs": [
+      700,
+      701,
+      702
+     ],
+     "page": 200
+    },
+    {
+     "slug": "invest-only-in-useful-projects",
+     "text": "Before investing, read the white paper and ask whether the product could ever be useful.",
+     "detail": "Most 2017 ICOs described useless products, like storing files on a blockchain, which can only hold small amounts of data shared by everyone. Spotting the scams wasn't difficult.",
+     "refs": [],
+     "page": 202
+    },
+    {
+     "slug": "let-facts-expose-scammers",
+     "text": "Instead of labeling people, show the facts and let them reach the conclusion.",
+     "detail": "The more you try to prove people wrong, the harder they defend themselves. Thirty-four ICO reviews just showed teams' evasive answers; every project flagged as a scam ran off with the money.",
+     "refs": [
+      704
+     ],
+     "page": 203
+    },
+    {
+     "slug": "go-to-original-sources",
+     "text": "Read the original research, since books and articles are only someone's interpretation of it.",
+     "detail": "Authors interpret studies in ways that benefit them, sometimes unconsciously. To judge Walker's 'Why We Sleep' and Guzey's critique, read both and check the sources they cite.",
+     "refs": [
+      721,
+      722
+     ],
+     "page": 213
+    },
+    {
+     "slug": "experts-resist-new-ideas",
+     "text": "Expect experts to resist new ideas, because confidence in knowledge blocks progress.",
+     "detail": "Max Planck said science advances one funeral at a time. A study of 452 star scientists found their fields revived with outsiders' work after they died.",
+     "refs": [
+      714,
+      715
+     ],
+     "page": 208
+    }
+   ]
+  },
+  {
+   "slug": "logical-fallacies",
+   "part": 3,
+   "title": "Logical fallacies",
+   "blurb": "Eighteen common reasoning traps that manipulators use and that we all fall into, with how to spot and sidestep each one.",
+   "points": [
+    {
+     "slug": "burden-of-proof-on-claimant",
+     "name": "Russell's teapot",
+     "text": "Make whoever makes a claim prove it; the skeptic owes no evidence.",
+     "detail": "Russell's teapot (burden of proof): you can't disprove a teapot orbiting between Jupiter and Saturn, but that doesn't make it real. Don't defend against wild claims, ask for a credible link.",
+     "refs": [
+      709
+     ],
+     "page": 205
+    },
+    {
+     "slug": "judge-what-not-who",
+     "name": "Appeal to authority",
+     "text": "Listen to what is said rather than who says it, and verify what matters.",
+     "detail": "A professor or ministry can be wrong: Canada's health ministry called swaddling harmful in 2016, then changed its stance in 2021. Fact-check important claims regardless of source; skip trivia.",
+     "refs": [
+      712,
+      713
+     ],
+     "page": 207
+    },
+    {
+     "slug": "counter-the-straw-man",
+     "name": "Straw man",
+     "text": "When someone twists your words, calmly say you never said that and restate your point.",
+     "detail": "A straw man swaps your argument for an absurd one to stir emotions and play to the audience. Repeating your thesis, as Jordan Peterson did in one interview, exposes the distortion.",
+     "refs": [
+      716
+     ],
+     "page": 209
+    },
+    {
+     "slug": "check-the-middle-steps",
+     "name": "Slippery slope",
+     "text": "Don't accept that A inevitably leads to B without examining the steps in between.",
+     "detail": "The slippery slope often comes from confusing correlation with causation: fewer Somali pirates tracks with global warming, but more pirates won't cool the planet.",
+     "refs": [
+      718
+     ],
+     "page": 210
+    },
+    {
+     "slug": "advice-valid-despite-hypocrisy",
+     "name": "What about yourself?!",
+     "text": "Judge advice on its merits, even when the advisor doesn't follow it.",
+     "detail": "A smoker saying smoking is harmful is still right. A coach on steroids recommending vitamins doesn't make vitamins useless, and a divorced person can still teach how to nurture relationships.",
+     "refs": [],
+     "page": 211
+    },
+    {
+     "slug": "part-isnt-the-whole",
+     "name": "Fallacy of composition",
+     "text": "Don't assume what's true of one part is true of the whole.",
+     "detail": "A boss yelled about missed deadlines at everyone; one question, 'Has my team ever missed one?', showed he was generalizing another team's failures. Not all football fans are hooligans.",
+     "refs": [],
+     "page": 212
+    },
+    {
+     "slug": "one-error-doesnt-sink-all",
+     "name": "Fallacy fallacy",
+     "text": "Don't dismiss someone's whole argument because one part of it is wrong.",
+     "detail": "Guzey found errors in the first chapter of 'Why We Sleep', which cast doubt on the whole book. But one false statement doesn't prove the rest false; read the whole thing first.",
+     "refs": [
+      721,
+      722
+     ],
+     "page": 213
+    },
+    {
+     "slug": "statistics-over-anecdotes",
+     "name": "Anecdotal evidence",
+     "text": "Decide based on large-sample statistics, not one person's story.",
+     "detail": "'Grandpa smoked until 98 without cancer' proves nothing; maybe he had good genes or died before diagnosis. We're bad with big numbers: a cent doubled daily for 30 days beats a million dollars.",
+     "refs": [
+      723
+     ],
+     "page": 214
+    },
+    {
+     "slug": "spot-target-drawn-after",
+     "name": "Texas sharpshooter",
+     "text": "Watch for people who pick the data first and draw the target around it.",
+     "detail": "Like a Texan painting a target around his bullet holes, soda makers found five countries that love their drink, listed where those countries excel, and claimed the soda caused it.",
+     "refs": [],
+     "page": 215
+    },
+    {
+     "slug": "counterexamples-arent-exceptions",
+     "name": "No true Scotsman",
+     "text": "Notice when someone waves away a counterexample as 'not a real' case.",
+     "detail": "'No true Scotsman adds sugar to porridge' turns every debunking fact into an exception so the speaker never has to admit being wrong.",
+     "refs": [],
+     "page": 216
+    },
+    {
+     "slug": "natural-isnt-always-good",
+     "name": "Appeal to nature",
+     "text": "Don't assume something is good for humans just because it's natural.",
+     "detail": "Arsenic is natural, and some primates mate as a greeting. Animal behavior is a poor argument for how humans should live, eat or do business.",
+     "refs": [
+      725
+     ],
+     "page": 216
+    },
+    {
+     "slug": "tradition-isnt-proof",
+     "name": "Appeal to tradition",
+     "text": "Don't keep doing something just because it has always been done.",
+     "detail": "Doctors once favored margarine over butter and didn't wash their hands between autopsies and childbirths. Society keeps learning, so old habits deserve fresh scrutiny.",
+     "refs": [
+      726,
+      727
+     ],
+     "page": 217
+    },
+    {
+     "slug": "find-the-third-option",
+     "name": "False dichotomy",
+     "text": "When offered only two choices, look for the third; there almost always is one.",
+     "detail": "'Either everyone can buy guns or ban them' ignores age limits and mental health checks. Splitting issues into two camps is an old divide-and-conquer tactic for polarizing people.",
+     "refs": [],
+     "page": 218
+    },
+    {
+     "slug": "personal-attacks-signal-manipulation",
+     "name": "Ad hominem",
+     "text": "When someone attacks the person instead of the argument, recognize manipulation.",
+     "detail": "Ad hominem poisons the well so the opponent's arguments aren't taken seriously. Calling someone a scammer or addict instead of answering usually means the truth isn't on the attacker's side.",
+     "refs": [
+      728,
+      729
+     ],
+     "page": 219
+    },
+    {
+     "slug": "beware-special-conditions",
+     "name": "Special pleading",
+     "text": "Distrust claims that only hold under special conditions or exemptions from the rules.",
+     "detail": "A 'psychic' who says you must believe in his gift to see it is using special pleading. A claim needing unique conditions to be true may be an exception or a lie.",
+     "refs": [],
+     "page": 220
+    },
+    {
+     "slug": "random-events-dont-balance",
+     "name": "Gambler's fallacy",
+     "text": "Don't expect past random outcomes to predict the next independent one.",
+     "detail": "After six reds, Sergey bet on black and lost his savings. We invent patterns to make a chaotic world feel predictable; accept that unrelated events are just that.",
+     "refs": [],
+     "page": 220
+    },
+    {
+     "slug": "popular-isnt-proof",
+     "name": "Appeal to popularity",
+     "text": "Don't believe something just because millions of people do.",
+     "detail": "Most people once mocked the Impressionists; the few who bought their paintings left wealthy heirs. Many people trying keto or healing crystals proves nothing about them.",
+     "refs": [
+      730
+     ],
+     "page": 221
+    },
+    {
+     "slug": "spot-circular-reasoning",
+     "name": "Circular reasoning",
+     "text": "Check whether an argument's conclusion is hiding among its premises.",
+     "detail": "'God exists because the Bible says so, and the Bible is God's word' loops back on itself. Politicians favor multi-link circles that are hard to untangle.",
+     "refs": [],
+     "page": 222
+    }
+   ]
+  },
+  {
+   "slug": "cognitive-biases",
+   "part": 3,
+   "title": "Cognitive biases",
+   "blurb": "The brain simplifies a complex world into shortcuts that mislead us, and knowing nine of the most common ones helps you catch them.",
+   "points": [
+    {
+     "slug": "calibrate-your-confidence",
+     "name": "Dunning-Kruger effect",
+     "text": "Don't overestimate yourself as a beginner or underestimate yourself as an expert.",
+     "detail": "The unskilled can't see their own mistakes, hence two-article 'experts' at the peak of stupidity. Experts doubt themselves; remind yourself how far you've come to counter impostor syndrome.",
+     "refs": [
+      731,
+      732
+     ],
+     "page": 223
+    },
+    {
+     "slug": "one-bad-event-isnt-everything",
+     "name": "Negativity bias",
+     "text": "Remember that bad events loom larger in memory than they deserve.",
+     "detail": "Noticing threats kept our ancestors alive. Today it makes people swear off Yandex Lavka over one bucket of urine delivered out of 2,643,678 orders.",
+     "refs": [
+      733,
+      734
+     ],
+     "page": 224
+    },
+    {
+     "slug": "compare-real-risk-reduction",
+     "name": "Zero risk bias",
+     "text": "Weigh how much total risk you cut, not whether you reach zero.",
+     "detail": "People prefer cutting a risk from 5% to 0% over 50% to 25%. Parents skip vaccines to avoid a nonexistent autism risk and take on the real risk of the disease.",
+     "refs": [
+      735,
+      736
+     ],
+     "page": 225
+    },
+    {
+     "slug": "suddenly-everywhere-is-attention",
+     "name": "Baader-Meinhof phenomenon",
+     "text": "When something suddenly seems everywhere, your attention changed, not the world.",
+     "detail": "Buy a red Mazda and you start seeing red Mazdas all over. The lazy brain ignores what it doesn't know until something makes it relevant.",
+     "refs": [],
+     "page": 226
+    },
+    {
+     "slug": "build-dont-control",
+     "name": "Illusion of control",
+     "text": "Don't mistake surveillance and rituals for real control over what happens.",
+     "detail": "Checking a partner's phone won't prevent cheating; building a strong, fulfilling relationship will. We overestimate our control and pick riskier options, and marketers exploit it.",
+     "refs": [],
+     "page": 226
+    },
+    {
+     "slug": "pick-lower-intensity-pain",
+     "name": "Peak-end rule",
+     "text": "Choose longer but milder discomfort, because memory keeps the peak, not the duration.",
+     "detail": "People chose to repeat a longer ice-water trial that ended warmer. Colonoscopy patients who picked slower and less painful remembered it as merely unpleasant.",
+     "refs": [
+      739,
+      741
+     ],
+     "page": 227
+    },
+    {
+     "slug": "let-go-of-unfinished-tasks",
+     "name": "Need for closure",
+     "text": "Let go of unfinished tasks without guilt and focus on what matters now.",
+     "detail": "You don't have to finish a dull book or film. Nikita keeps unfinished projects that don't occupy his thoughts and ships imperfect ones: if users don't complain, you launched too late.",
+     "refs": [
+      743
+     ],
+     "page": 229
+    },
+    {
+     "slug": "inaction-has-costs",
+     "name": "Underestimation of inaction",
+     "text": "Remember that endless deliberating can cost more than a wrong decision.",
+     "detail": "We believe inaction is less harmful than a mistake, but sometimes a decision that turns out wrong beats wasted time. Balance taking time with not stalling.",
+     "refs": [
+      744,
+      745
+     ],
+     "page": 229
+    },
+    {
+     "slug": "notice-irrelevant-anchors",
+     "name": "Framing effect",
+     "text": "Notice when an unrelated number or image you just saw sways your choice.",
+     "detail": "People shown higher last three digits of their Social Security number were willing to pay more for a service, though the number is random.",
+     "refs": [
+      746
+     ],
+     "page": 230
+    }
+   ]
+  },
+  {
+   "slug": "your-brain-vs-you",
+   "part": 3,
+   "title": "Your brain vs you",
+   "blurb": "Your brain saves energy by rationalizing and filling gaps, so you need to watch it closely and persuade others gently.",
+   "points": [
+    {
+     "slug": "catch-lazy-rationalizations",
+     "text": "Catch your brain passing off lazy choices as well-researched ones.",
+     "detail": "Nikita claimed his coffee was the best value, 'I've checked', after trying three or four brands. The brain rationalizes to dodge effort and deceives you the moment you drop your guard.",
+     "refs": [],
+     "page": 231
+    },
+    {
+     "slug": "read-opposing-experts",
+     "text": "Regularly read experts who disagree with you and correct yourself when they're right.",
+     "detail": "Fear of being wrong is a tribal survival instinct, so we seek confirming information. Admitting mistakes and shedding misconceptions is one of the best things you can do for your future.",
+     "refs": [],
+     "page": 232
+    },
+    {
+     "slug": "brain-fills-the-gaps",
+     "text": "Remember your brain invents explanations to fill gaps in what it knows.",
+     "detail": "The eye's blind spot gets filled in. A split-brain patient drew a pan his speaking hemisphere never saw, then his brain made up a reason he'd wanted to draw it.",
+     "refs": [
+      747,
+      748,
+      749
+     ],
+     "page": 233
+    },
+    {
+     "slug": "persuade-with-questions",
+     "text": "Persuade people by asking questions that reveal contradictions, not by criticizing them.",
+     "detail": "The Socratic method is slow but works. Instead of mocking a woman's steering-wheel crystals, ask where the airbag is and what happens to the crystals when it deploys.",
+     "refs": [
+      751,
+      752
+     ],
+     "page": 235
+    },
+    {
+     "slug": "give-persuasion-time",
+     "text": "Give important conversations time and revisit them as new facts emerge.",
+     "detail": "Rushing makes people defensive. Nikita let ICO believers invest and waited a year or two; some lost up to 98% of their money.",
+     "refs": [
+      753
+     ],
+     "page": 236
+    },
+    {
+     "slug": "never-say-told-you-so",
+     "text": "When you're proven right, never say 'I told you so.'",
+     "detail": "Changing an opinion and admitting a mistake takes strength few people have, so don't make their burden heavier with belittling comments.",
+     "refs": [],
+     "page": 236
+    }
+   ]
+  },
+  {
+   "slug": "judging-research",
+   "part": 3,
+   "title": "Judging research",
+   "blurb": "Not all research is equal, so learn which studies deserve trust and where to check them without sliding into paranoia.",
+   "points": [
+    {
+     "slug": "google-the-cited-studies",
+     "text": "Before acting on a captivating book, look up the studies it cites.",
+     "detail": "Many popular books build catchy claims on dubious research. If you can't find the studies, that's a bad sign; if the text is dense, read the abstract.",
+     "refs": [],
+     "page": 237
+    },
+    {
+     "slug": "trust-peer-reviewed-journals",
+     "text": "Trust studies in peer-reviewed journals over ones posted only on a website.",
+     "detail": "Peer review by scientists in the same field filters out blatant falsehoods. When an author told Nikita he doesn't trust journals, that meant the scientific community had rejected the work.",
+     "refs": [],
+     "page": 238
+    },
+    {
+     "slug": "skepticism-without-paranoia",
+     "text": "Don't slide into paranoia; at some point, trust well-vetted research.",
+     "detail": "Seven hundred positive reviews and three negative ones mean a likely good meal. A 500,000-person study is trustworthy; you don't need to test all seven billion people.",
+     "refs": [],
+     "page": 239
+    },
+    {
+     "slug": "prefer-double-blind-trials",
+     "text": "Give the most weight to randomized double-blind trials, the gold standard of research.",
+     "detail": "Volunteers are randomly split into no treatment, placebo and the real pill, and even the measuring scientist doesn't know who got what until results are tallied.",
+     "refs": [],
+     "page": 240
+    },
+    {
+     "slug": "single-cases-arent-conclusions",
+     "text": "Don't draw conclusions from a single-case report or a scientific opinion.",
+     "detail": "One thrombosis after a vaccine may be an exception; such reports only prompt real research in journals like The Lancet. Scientific opinion is the lowest level of evidence.",
+     "refs": [
+      754
+     ],
+     "page": 240
+    },
+    {
+     "slug": "rely-on-meta-studies",
+     "text": "Rely on meta-studies, which analyze the whole body of trustworthy research on a topic.",
+     "detail": "An umbrella meta-study sifting thousands of contradictory coffee results found no harm up to four cups a day and many benefits.",
+     "refs": [],
+     "page": 241
+    },
+    {
+     "slug": "learn-any-topic-yourself",
+     "text": "Spend a few hours on any topic; you don't need a degree to understand research.",
+     "detail": "A high-school education is enough to read a meta-study. Reading the science on animal products, not just compassion, is what made Nikita go vegan.",
+     "refs": [],
+     "page": 241
+    },
+    {
+     "slug": "check-claims-on-pubmed",
+     "text": "Check any claim by searching PubMed for studies that passed scrutiny.",
+     "detail": "Type a statement like 'drug war is ineffective' into NCBI's aggregator. That search showed the drug war does more harm than good, while Portugal's support program cut heroin use.",
+     "refs": [
+      755,
+      757,
+      758,
+      759
+     ],
+     "page": 242
+    }
+   ]
+  }
+ ]
+}

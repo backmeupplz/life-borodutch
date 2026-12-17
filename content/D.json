@@ -1,0 +1,542 @@
+{
+ "sections": [
+  {
+   "slug": "plant-based-eating",
+   "part": 2,
+   "title": "Plant-based eating",
+   "blurb": "Why cutting animal products step by step lowers your risk of heart disease, diabetes and cancer, and how to make the switch without running out of energy.",
+   "points": [
+    {
+     "slug": "build-meals-on-legumes",
+     "text": "Go plant-based through knowledge, building meals on legumes, grains and lentils rather than salads.",
+     "detail": "Beginner vegans often quit feeling tired because salads are low in calories while we need about 2,000 kcal a day; legumes, grains and lentils supply protein, carbs and fiber.",
+     "refs": [
+      531,
+      532,
+      533
+     ],
+     "page": 141
+    },
+    {
+     "slug": "chicken-breast-not-lean",
+     "text": "Stop treating chicken breast as a lean health food; it no longer is.",
+     "detail": "Today's meat is radically different from what people ate decades ago: modern chicken breasts contain more fat than their counterparts from forty years ago.",
+     "refs": [
+      534
+     ],
+     "page": 141
+    },
+    {
+     "slug": "better-dairy-and-meat-sources",
+     "text": "If you keep dairy or meat, buy grass-fed farm milk and bison, rabbit, elk or lamb.",
+     "detail": "Supermarket dairy isn't the best calcium source since big producers feed cows cheap grain, and these meats haven't yet been pumped with antibiotics and chemicals by giant conglomerates.",
+     "refs": [
+      535,
+      536,
+      537
+     ],
+     "page": 142
+    },
+    {
+     "slug": "watch-slaughterhouse-footage",
+     "text": "Watch a few minutes of official slaughterhouse footage before deciding eating meat is fine.",
+     "detail": "US slaughterhouse workers can't bring phones to work, and meat sales drop when footage leaks online; 99% of North American supermarket chicken shows \"white striping\" from cruel farming.",
+     "refs": [
+      542,
+      543,
+      544,
+      547
+     ],
+     "page": 143
+    },
+    {
+     "slug": "limit-animal-products-longevity",
+     "text": "Treat cutting animal products as the closest thing to a longevity pill.",
+     "detail": "The goal is healthspan, not just lifespan: limiting animal products lowers the risk of the sudden illnesses that cut lives short, and the authors collected the studies by stage, from meat-eater to vegan.",
+     "refs": [
+      561
+     ],
+     "page": 148
+    },
+    {
+     "slug": "cut-processed-meat-first",
+     "text": "Start by cutting processed meat like bacon, ham, sausages and hot dogs.",
+     "detail": "Dropping processed meat is linked to an 84% lower risk of ischemic heart disease, 51% lower risk of type 2 diabetes and 35% lower risk of colorectal cancer.",
+     "refs": [
+      564,
+      565,
+      566
+     ],
+     "page": 149
+    },
+    {
+     "slug": "drop-red-meat-too",
+     "text": "Drop red meat next to lower your risk of early death.",
+     "detail": "Giving up red meat on top of processed meat is linked to 21% lower overall mortality, 29% lower cardiovascular mortality, 32% lower diabetes risk, and less stroke, breast and prostate cancer.",
+     "refs": [
+      568,
+      569,
+      570,
+      571,
+      572,
+      573,
+      574
+     ],
+     "page": 149
+    },
+    {
+     "slug": "eat-small-fish-only",
+     "text": "If you keep eating fish, choose small ones like smelt and anchovies.",
+     "detail": "Fish carry old DDT residues and heavy metals such as mercury, which can reach and accumulate in the brain; smaller fish contain fewer toxins.",
+     "refs": [
+      590,
+      592,
+      593,
+      594,
+      595
+     ],
+     "page": 151
+    },
+    {
+     "slug": "farmed-fish-antibiotics",
+     "text": "Don't assume farmed fish is the clean alternative to wild fish.",
+     "detail": "Fish sicken en masse in confined systems, so farms pump them with antibiotics, which kill your good gut microflora along with the bad.",
+     "refs": [
+      596,
+      597,
+      598
+     ],
+     "page": 152
+    },
+    {
+     "slug": "fully-plant-based-gains",
+     "text": "Go fully plant-based for the biggest drop in disease risk and inflammation.",
+     "detail": "Giving up all animal products is linked to 74% lower diabetes risk, 67% lower hypertension risk and 15% lower cancer risk; inflammation markers fall sharply, and lower inflammation means lower cancer risk.",
+     "refs": [
+      575,
+      576,
+      599,
+      600,
+      601,
+      602,
+      603
+     ],
+     "page": 152
+    },
+    {
+     "slug": "try-plants-with-b12",
+     "text": "Try a plant-based diet for a while, with enough protein and B12.",
+     "detail": "Tiredness on plants usually means too little protein, an unbalanced diet or missing B12, vitamins and minerals; swap a steak for lentil soup with vegetables and spices.",
+     "refs": [],
+     "page": 154
+    }
+   ]
+  },
+  {
+   "slug": "workspace",
+   "part": 2,
+   "title": "Workspace",
+   "blurb": "How to turn the place where you spend most of your waking hours into a healthier, standing workspace without spending a fortune.",
+   "points": [
+    {
+     "slug": "work-standing-up",
+     "text": "Work standing up, because long hours of sitting are linked to a shorter life.",
+     "detail": "Standing isn't proven beneficial, but sedentary life correlates with shortened lifespan; standing keeps you shifting and moving, and helps creativity too.",
+     "refs": [
+      608,
+      609,
+      610,
+      611,
+      612,
+      613
+     ],
+     "page": 155
+    },
+    {
+     "slug": "standing-desk-setup",
+     "text": "Keep elbows at 90 degrees, the monitor at eye level and a soft mat underfoot.",
+     "detail": "A laptop stand or monitor mount ends neck pain, and a soft 3–4 cm mat prevents the foot pain of standing on a hard floor.",
+     "refs": [],
+     "page": 156
+    },
+    {
+     "slug": "skip-electric-desk",
+     "text": "Skip the electric desk; a cheap manual table or IKEA hack works fine.",
+     "detail": "The author put a sawn-down five-dollar IKEA LACK table on his desk; spend instead on hiding cables and putting monitors on brackets.",
+     "refs": [],
+     "page": 157
+    },
+    {
+     "slug": "switch-to-standing-gradually",
+     "text": "Switch to standing gradually, starting with an hour a day.",
+     "detail": "After years of sitting, stabilizing muscles atrophy, so early soreness is normal rather than a reason to quit; the author's muscles adapted and he now stands eight hours a day.",
+     "refs": [],
+     "page": 157
+    }
+   ]
+  },
+  {
+   "slug": "neuroplasticity",
+   "part": 2,
+   "title": "Neuroplasticity",
+   "blurb": "How novelty, practice and people keep your brain adaptable, and why a few focused hours beat the myth of 10,000.",
+   "points": [
+    {
+     "slug": "say-yes-to-novelty",
+     "text": "Say yes to new hobbies, books, premieres and trips to grow your brain.",
+     "detail": "Any novelty, even brushing with the other hand or taking a new route to work, forms neural connections; a routine of dull work and the same commute keeps you on a handful.",
+     "refs": [
+      615,
+      617,
+      618
+     ],
+     "page": 161
+    },
+    {
+     "slug": "practice-to-thicken-connections",
+     "text": "Revisit and practice what you learn so the neural bridges grow strong.",
+     "detail": "Skimming builds shaky bridges that only create an illusion of knowing; each return to a topic thickens the connection, and more bridges also make the brain decide faster.",
+     "refs": [
+      619,
+      620
+     ],
+     "page": 162
+    },
+    {
+     "slug": "learning-effort-is-normal",
+     "text": "Expect learning to feel hard, because your brain is built to save energy.",
+     "detail": "The brain uses about 20% of your energy and new connections are costly; evolution tuned it for survival and reproduction, not self-development.",
+     "refs": [
+      625,
+      626,
+      627
+     ],
+     "page": 165
+    },
+    {
+     "slug": "consume-challenging-content",
+     "text": "Feed your brain challenging content, because low-quality input makes everything else harder.",
+     "detail": "The brain adapts to the level of challenge you give it; the more scientific books you read, the easier reading them becomes.",
+     "refs": [
+      628
+     ],
+     "page": 166
+    },
+    {
+     "slug": "stay-social-live-longer",
+     "text": "Stay close to family and friends, since sociable people outlive loners.",
+     "detail": "Conversation engages mirror neurons that model what others think and feel; days alone in front of the TV are linked to higher risk of Alzheimer's, Parkinson's and similar diseases.",
+     "refs": [
+      629,
+      630,
+      631,
+      632
+     ],
+     "page": 167
+    },
+    {
+     "slug": "twenty-hours-not-ten-thousand",
+     "text": "Forget the 10,000-hour rule; about twenty hours of doing gets you above average.",
+     "detail": "The 10,000 figure came from averaging violinists' practice; Josh Kaufman argues twenty hours of hands-on practice, not theory, takes most skills above average.",
+     "refs": [
+      640,
+      641,
+      644,
+      645
+     ],
+     "page": 169
+    },
+    {
+     "slug": "beat-most-people-not-champions",
+     "text": "Aim to beat most people, not the Olympic champion, with twenty minutes a day.",
+     "detail": "Most people never start or quit at once; the author learns German twenty minutes a day and can already chat with Germans.",
+     "refs": [],
+     "page": 170
+    },
+    {
+     "slug": "forget-ten-thousand-steps",
+     "text": "Don't stress about 10,000 steps; 4,000 steps plus a short bike ride counts.",
+     "detail": "The number was rounded up from Japanese office workers' 8,000 average; walking 4,000 steps and riding a bike for 20 minutes can be your cardio.",
+     "refs": [
+      642,
+      643
+     ],
+     "page": 168
+    },
+    {
+     "slug": "create-instead-of-consume",
+     "text": "Spend a month creating content instead of consuming it.",
+     "detail": "For thirty days the author skipped news, books and shows and only wrote posts and articles, gaining far more experience than scrolling would have.",
+     "refs": [],
+     "page": 171
+    }
+   ]
+  },
+  {
+   "slug": "motivation",
+   "part": 2,
+   "title": "Motivation",
+   "blurb": "Why action comes before motivation, and how small steps, broad knowledge and steady reading keep you moving.",
+   "points": [
+    {
+     "slug": "two-minute-start",
+     "text": "Stop waiting for the muse; promise yourself just two minutes and start.",
+     "detail": "Action generates motivation, not the other way around; set a timer for two minutes and you'll get immersed and keep going, whether it's yoga, piano or coding.",
+     "refs": [],
+     "page": 172
+    },
+    {
+     "slug": "focus-on-next-step",
+     "text": "Keep big goals in the background and focus on the next single step.",
+     "detail": "Picturing the finished goal gives an early dopamine hit; the author wrote this book one planned part at a time and judges progress against his past results, not fixed targets.",
+     "refs": [],
+     "page": 173
+    },
+    {
+     "slug": "learn-across-disciplines",
+     "text": "Learn the basics of several fields, because innovation happens at their intersections.",
+     "detail": "As David Epstein argues in \"Range,\" someone with shallower knowledge across five fields is likelier to start a revolution than a specialist.",
+     "refs": [
+      647
+     ],
+     "page": 174
+    },
+    {
+     "slug": "books-as-mentors",
+     "text": "Don't hunt for a mentor; let book authors mentor you instead.",
+     "detail": "Good mentors are rare and hard to win over, but many wrote books; favor nonfiction, and read fiction thoughtfully or discuss it in a book club.",
+     "refs": [],
+     "page": 175
+    },
+    {
+     "slug": "own-your-development",
+     "text": "Take charge of your own growth rather than waiting for someone to push you.",
+     "detail": "Many people stop developing once school pressure ends; build a rhythm of sport, projects and reading, and sooner or later it will ignite a spark.",
+     "refs": [],
+     "page": 177
+    },
+    {
+     "slug": "swap-music-for-audiobooks",
+     "text": "Swap music streaming for audiobooks to read during commutes, chores and workouts.",
+     "detail": "This habit lets the author get through three to four books a month.",
+     "refs": [],
+     "page": 177
+    },
+    {
+     "slug": "retain-what-you-read",
+     "text": "After a book, read its summaries and write a review to make it stick.",
+     "detail": "The goal isn't to memorize every word; summaries surface what you missed, and sharing a review helps fix it in memory.",
+     "refs": [],
+     "page": 178
+    },
+    {
+     "slug": "read-authors-you-disagree-with",
+     "text": "Read authors you disagree with to genuinely widen your horizons.",
+     "detail": "The author read all of Jordan Peterson's books despite differing views and still found valuable insights.",
+     "refs": [],
+     "page": 178
+    }
+   ]
+  },
+  {
+   "slug": "productivity",
+   "part": 2,
+   "title": "Productivity",
+   "blurb": "A handful of simple planning rules that free your head, keep tasks moving and make hard work easier to start.",
+   "points": [
+    {
+     "slug": "friction-for-bad-habits",
+     "text": "Add friction to bad habits and remove it from good ones.",
+     "detail": "Don't keep chips or chocolate at home; lay out your workout clothes and sneakers the night before.",
+     "refs": [
+      528,
+      654
+     ],
+     "page": 179
+    },
+    {
+     "slug": "write-tasks-down-immediately",
+     "text": "Write every task into your planner the moment it comes up.",
+     "detail": "Trying to remember things fuels burnout; the author even logs emails to answer, keeping his inbox empty.",
+     "refs": [],
+     "page": 180
+    },
+    {
+     "slug": "two-minute-rule",
+     "text": "If a task takes under two minutes, do it right away.",
+     "detail": "Spilled jam in the fridge? Clean the shelf now instead of keeping it in your head.",
+     "refs": [],
+     "page": 180
+    },
+    {
+     "slug": "log-unplanned-wins",
+     "text": "Log tasks you finished even if they weren't planned, then tick them off.",
+     "detail": "The checkmark gives the brain a dopamine reward, creating a positive loop; review how much you did at day's end.",
+     "refs": [],
+     "page": 181
+    },
+    {
+     "slug": "break-tasks-small",
+     "text": "Break big, vague tasks into short, specific, actionable steps.",
+     "detail": "\"Clean the apartment\" feels daunting; \"make the bed, vacuum, clean the sink, take out the trash\" doesn't.",
+     "refs": [],
+     "page": 181
+    },
+    {
+     "slug": "date-every-task",
+     "text": "Give every task a date, or at least a month.",
+     "detail": "You'll know how much each day holds, and nothing gets lost in a \"someday\" folder.",
+     "refs": [],
+     "page": 182
+    },
+    {
+     "slug": "replan-instead-of-rolling-over",
+     "text": "Plan daily, weekly and monthly, spreading overflow across future days instead of rolling it over.",
+     "detail": "Like road signs that drivers learn to ignore, tasks moved again and again start to look optional, and the brain filters them out.",
+     "refs": [
+      655,
+      656,
+      657,
+      658,
+      659,
+      660,
+      661
+     ],
+     "page": 183
+    },
+    {
+     "slug": "eat-the-frog",
+     "text": "Tackle your most unpleasant task first thing in the morning.",
+     "detail": "Brian Tracy's \"frog\" won't hang over your whole day, and willpower is lowest in the evening; do one or two a day, not twenty at once.",
+     "refs": [
+      662,
+      663
+     ],
+     "page": 183
+    },
+    {
+     "slug": "one-task-at-a-time",
+     "text": "Look at one task at a time instead of a giant list.",
+     "detail": "The author's planner, Todorant, shows only the current task, so you do it calmly, mark it done and open the next.",
+     "refs": [],
+     "page": 184
+    }
+   ]
+  },
+  {
+   "slug": "goals-and-stoicism",
+   "part": 2,
+   "title": "Goals and Stoicism",
+   "blurb": "Finding a goal worth getting up for and using Stoic practices to stay content, grateful and calm while still striving.",
+   "points": [
+    {
+     "slug": "desires-are-borrowed",
+     "text": "Recognize that most of your desires are borrowed from the people around you.",
+     "detail": "Mimetic desire theory holds we want what our group wants to avoid being cast out; that's why you resemble your five closest friends.",
+     "refs": [
+      664,
+      665,
+      666,
+      667
+     ],
+     "page": 185
+    },
+    {
+     "slug": "list-three-hundred-desires",
+     "text": "Write a list of three hundred desires to uncover your true ones.",
+     "detail": "The first two hundred and fifty tend to come from friends, ads, books and films; once those run out, real desires can surface.",
+     "refs": [],
+     "page": 186
+    },
+    {
+     "slug": "choose-noble-global-goal",
+     "text": "Choose a noble global goal bigger than your own lifetime.",
+     "detail": "It needn't be achievable in your life, since descendants can continue it; what matters is knowing why you get out of bed each morning.",
+     "refs": [],
+     "page": 188
+    },
+    {
+     "slug": "content-yet-wanting-more",
+     "text": "Be content with what you have now while still wanting more.",
+     "detail": "You don't need to poison the present with dissatisfaction to keep moving; Stoics are grateful for what they have and still eager to move forward.",
+     "refs": [],
+     "page": 188
+    },
+    {
+     "slug": "feel-emotions-pause-actions",
+     "text": "Feel every emotion fully, but pause before acting on it.",
+     "detail": "Stoics feel joy, anger and envy, but ask whether acting will get the outcome they want; positive emotions are fine within reasonable limits.",
+     "refs": [],
+     "page": 189
+    },
+    {
+     "slug": "remember-death-enjoy-life",
+     "text": "Remember death as a reason to squeeze more joy out of a brief life.",
+     "detail": "Memento mori doesn't mean nothing matters; for Stoics it means life is short, so get the most joy and happiness from it.",
+     "refs": [],
+     "page": 190
+    },
+    {
+     "slug": "negative-premeditation",
+     "text": "Each day, imagine how things could be worse, then feel grateful they aren't.",
+     "detail": "Appreciate breathing freely or swallowing water easily; meet a friend as if it were your last conversation, fully present and off your phone.",
+     "refs": [
+      674
+     ],
+     "page": 190
+    },
+    {
+     "slug": "practice-self-restriction",
+     "text": "Practice temporary self-restriction, like camping or fasting, to renew gratitude.",
+     "detail": "After a camping trip, a roof, heater, shower and toilet feel precious; eating only twice a day makes each dinner special.",
+     "refs": [],
+     "page": 192
+    },
+    {
+     "slug": "forgive-to-free-energy",
+     "text": "Forgive people who wronged you to stop wasting energy on them.",
+     "detail": "Marcus Aurelius forgave a general who rebelled against him; we constantly think about those we can't forgive and barely remember those we have.",
+     "refs": [
+      676,
+      677
+     ],
+     "page": 193
+    }
+   ]
+  },
+  {
+   "slug": "meditation-and-therapy",
+   "part": 2,
+   "title": "Meditation and therapy",
+   "blurb": "Simple daily meditation and, when needed, professional help as steady sources of calm and spiritual energy.",
+   "points": [
+    {
+     "slug": "meditate-ten-minutes-daily",
+     "text": "Meditate every day; ten minutes with a timer is enough.",
+     "detail": "Studies show meditation boosts neuroplasticity and reduces anxiety, and there's no evidence duration is key; there's always time for it, even with fifty tasks a day.",
+     "refs": [
+      685,
+      686,
+      687,
+      688
+     ],
+     "page": 194
+    },
+    {
+     "slug": "observe-thoughts-dont-stop-them",
+     "text": "Don't try to stop your thoughts; just watch them come and go.",
+     "detail": "There's no such thing as a failed meditation: a few moments of stillness while letting thoughts pass is a success.",
+     "refs": [],
+     "page": 194
+    },
+    {
+     "slug": "consider-therapy-in-crisis",
+     "text": "Consider seeing a psychologist when you're going through a crisis.",
+     "detail": "The author's acquaintances called therapy a vital stage in their lives, and people can gain spiritual energy during sessions.",
+     "refs": [],
+     "page": 195
+    }
+   ]
+  }
+ ]
+}

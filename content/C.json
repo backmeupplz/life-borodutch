@@ -1,0 +1,659 @@
+{
+ "sections": [
+  {
+   "slug": "extra-weight",
+   "part": 2,
+   "title": "Extra weight",
+   "blurb": "Why popular weight-loss stories, workouts and surgeries mislead, and why the scale moves only when you change what you eat.",
+   "points": [
+    {
+     "slug": "ignore-weight-loss-anecdotes",
+     "text": "Don't copy someone else's weight-loss story; genetics, age and hidden details make it useless.",
+     "detail": "Winners omit facts, like the muscular guy praising chicken and rice while injecting steroids, and metabolism changes with age: what worked at 18 may fail at 25.",
+     "refs": [
+      204,
+      205,
+      206
+     ],
+     "page": 88
+    },
+    {
+     "slug": "read-studies-not-bloggers",
+     "text": "Read the scientific studies yourself instead of trusting bloggers and their interpretations.",
+     "detail": "Studies average the experience of hundreds or thousands of people, and their abstracts are written so non-scientists can understand them. Idols citing science may be cherry-picking.",
+     "refs": [],
+     "page": 89
+    },
+    {
+     "slug": "lose-weight-before-sport",
+     "text": "If you're overweight, lose the weight first and save the gym for later.",
+     "detail": "Strength training builds muscle but doesn't burn fat, and cardio with a lot of excess weight is even harmful; for overweight people every walk is already cardio.",
+     "refs": [
+      207,
+      208,
+      209
+     ],
+     "page": 90
+    },
+    {
+     "slug": "exercise-raises-appetite",
+     "text": "Don't count on exercise to slim you down, because it mainly raises your appetite.",
+     "detail": "Studies show exercise doesn't drive weight loss and can promote gain; even thinking about working out can make you want to eat.",
+     "refs": [
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217
+     ],
+     "page": 90
+    },
+    {
+     "slug": "calories-in-calories-out",
+     "text": "Lose weight by counting calories and eating less than you burn, not by exercising.",
+     "detail": "It's simple physics: calories in minus calories burned. A deficit means you lose weight, a surplus means you gain it; most diets work at first only because people eat less.",
+     "refs": [
+      218
+     ],
+     "page": 91
+    },
+    {
+     "slug": "skip-weight-loss-surgery",
+     "text": "Skip surgery for weight you can lose by changing how you eat.",
+     "detail": "Fat cells don't multiply as you gain, they just grow and later shrink, so removed fat won't regenerate while the rest keeps growing. People with neurological causes of weight change should consult a doctor.",
+     "refs": [
+      221,
+      222,
+      225,
+      226
+     ],
+     "page": 91
+    }
+   ]
+  },
+  {
+   "slug": "diets-and-intermittent-eating",
+   "part": 2,
+   "title": "Diets and intermittent eating",
+   "blurb": "Why restrictive diets fail, and how eating within a daily time window keeps weight off and puts the body's repair processes to work.",
+   "points": [
+    {
+     "slug": "diets-are-temporary",
+     "text": "Don't rely on diets, because they end and the weight comes back.",
+     "detail": "People return to forbidden foods and regain the weight, often more. The weight lost includes muscle, and what returns is fat.",
+     "refs": [
+      227,
+      228,
+      229
+     ],
+     "page": 92
+    },
+    {
+     "slug": "balanced-diet-over-elimination",
+     "text": "Eat a balanced diet instead of cutting out fats or carbs entirely.",
+     "detail": "Clinical trials found the ketogenic diet works short-term but not long-term, and people who eliminated a nutrient lost weight less effectively than those eating balanced meals.",
+     "refs": [
+      230,
+      231,
+      232
+     ],
+     "page": 93
+    },
+    {
+     "slug": "eat-within-time-window",
+     "text": "Eat within a four-to-ten-hour window and have only water and tea outside it.",
+     "detail": "Time-restricted eating isn't starvation, just a shorter feeding window. It's hard to overeat in four to eight hours, and research shows it works for weight loss.",
+     "refs": [
+      239,
+      240,
+      241,
+      242,
+      243,
+      244
+     ],
+     "page": 94
+    },
+    {
+     "slug": "hunger-adapts-to-schedule",
+     "text": "Stick to fixed mealtimes, because hunger adapts to your schedule within days.",
+     "detail": "The hunger hormone ghrelin follows circadian rhythms and adjusts quickly, so after a few days it stops firing when you don't plan to eat.",
+     "refs": [
+      235,
+      238
+     ],
+     "page": 95
+    },
+    {
+     "slug": "no-snacks-outside-window",
+     "text": "Don't snack outside your eating window, not even 100–200 calories.",
+     "detail": "Studies claiming time-restricted eating fails had participants snacking between meals, which the author calls intermittent undereating, not intermittent fasting.",
+     "refs": [
+      245
+     ],
+     "page": 95
+    },
+    {
+     "slug": "intermittent-eating-benefits",
+     "text": "Give your body long food-free stretches so it can burn fat and repair itself.",
+     "detail": "Without food the body makes ketones that turn fat into energy and focuses on cleansing and restoration. In mice, intermittent eating extends lifespan by a third, though it's unclear for humans.",
+     "refs": [
+      247,
+      248,
+      249,
+      250,
+      251
+     ],
+     "page": 96
+    },
+    {
+     "slug": "fewer-meals-not-more",
+     "text": "Eat one or two meals a day rather than five or six small ones.",
+     "detail": "Only total calories matter, not meal frequency. Frequent meals clash with circadian rhythms and make hunger return every two to three hours.",
+     "refs": [
+      305,
+      306,
+      308,
+      309,
+      310
+     ],
+     "page": 103
+    },
+    {
+     "slug": "try-one-day-fast",
+     "text": "Try fasting for a day once to discover what your body can handle.",
+     "detail": "A day of fasting showed no harm in any research the author found and triggers autophagy (Nobel Prize, 2016). Longer fasts are hard and add nothing intermittent eating can't.",
+     "refs": [
+      311,
+      312,
+      313,
+      314,
+      315
+     ],
+     "page": 104
+    },
+    {
+     "slug": "use-good-stress",
+     "text": "Use mild physical stress like cold, sauna and fasting to switch on cell repair.",
+     "detail": "Stressed cells shift from reproduction to survival and restoration, and mice regularly exposed to stress live longer. Extreme stress like hypothermia harms rather than heals.",
+     "refs": [
+      326,
+      327,
+      328,
+      330
+     ],
+     "page": 106
+    },
+    {
+     "slug": "stop-last-minute-rushing",
+     "text": "Stop leaving things to the last minute, because that kind of stress shortens life.",
+     "detail": "Psychological stress, like catching a train at the last second or racing to the airport, exhausts the nervous system instead of rejuvenating the body.",
+     "refs": [
+      329
+     ],
+     "page": 107
+    }
+   ]
+  },
+  {
+   "slug": "calories-and-tracking",
+   "part": 2,
+   "title": "Calories and tracking",
+   "blurb": "The plain arithmetic of weight loss: count every calorie, sleep enough, weigh yourself daily and stop blaming individual nutrients.",
+   "points": [
+    {
+     "slug": "all-calories-are-equal",
+     "text": "Treat all calories as equal, because there are no good or bad ones.",
+     "detail": "You can't eat 3,000 calories of protein without carbs and fat, and even a diet of grilled chicken breasts adds fat, not just muscle.",
+     "refs": [
+      252,
+      253
+     ],
+     "page": 98
+    },
+    {
+     "slug": "no-food-rewards-for-workouts",
+     "text": "Don't reward a workout with a treat; one doughnut erases it.",
+     "detail": "A weightlifting session may burn barely 150 kcal and an hour's run about 450 kcal, while 100 g of chocolate doughnut holds 452 kcal.",
+     "refs": [
+      254,
+      260,
+      261
+     ],
+     "page": 98
+    },
+    {
+     "slug": "protein-window-myth",
+     "text": "Don't rush your post-workout shake; the protein window is a myth.",
+     "detail": "Food takes about 24 hours to digest, and the timing of protein, fat or carb intake doesn't affect anything.",
+     "refs": [
+      255,
+      256,
+      257,
+      258,
+      259
+     ],
+     "page": 98
+    },
+    {
+     "slug": "count-every-bite",
+     "text": "Count every chip and nut you grab, or your calorie numbers lie.",
+     "detail": "It's impossible to keep excess weight in a true deficit; the missing calories usually hide in snacks, and one bag of chips holds 545 kcal.",
+     "refs": [
+      264,
+      265,
+      266
+     ],
+     "page": 99
+    },
+    {
+     "slug": "sleep-to-lose-weight",
+     "text": "Get enough sleep if you want to lose weight.",
+     "detail": "Sleep loss lowers leptin and raises ghrelin and cortisol, boosts cravings for sweet and fatty food, and can lead to insulin resistance; people eat about 385 extra kcal after a sleepless night.",
+     "refs": [
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      281,
+      282
+     ],
+     "page": 100
+    },
+    {
+     "slug": "stop-demonizing-nutrients",
+     "text": "Stop demonizing fats, carbs or protein; each is valuable in the right amount.",
+     "detail": "A healthy person needs at least 40–50 g of fat a day, and avoiding it hurts absorption of vitamin D and calcium. Neither fats nor carbs make us fat.",
+     "refs": [
+      291,
+      292,
+      293,
+      298,
+      299
+     ],
+     "page": 101
+    },
+    {
+     "slug": "weigh-yourself-daily",
+     "text": "Weigh yourself every day, because fast feedback keeps the results.",
+     "detail": "Daily weighers lost more than weekly ones. Seeing a 500 g gain the next day lets you adjust; the author logs weight, body fat, waist and eating window daily.",
+     "refs": [
+      319,
+      320
+     ],
+     "page": 105
+    }
+   ]
+  },
+  {
+   "slug": "supplements",
+   "part": 2,
+   "title": "Vitamins and supplements",
+   "blurb": "Test before you supplement, distrust pills and fat burners, and get key nutrients like omega-3 and B12 from cheap whole foods.",
+   "points": [
+    {
+     "slug": "blood-test-before-vitamins",
+     "text": "Get a blood test before buying vitamins, and take only what you lack.",
+     "detail": "No deficiency, no need to take anything. If you find one, buy those specific vitamins: multivitamins are barely regulated and may not contain what the label says.",
+     "refs": [
+      321,
+      322
+     ],
+     "page": 105
+    },
+    {
+     "slug": "fat-burners-dont-work",
+     "text": "Don't buy fat burners or trust 'negative-calorie' foods like celery; neither works.",
+     "detail": "If a supplement worked, its maker would fund cheap research to advertise it. And no food, celery or pineapple included, burns more calories than it contains.",
+     "refs": [
+      323,
+      324,
+      325
+     ],
+     "page": 106
+    },
+    {
+     "slug": "flaxseed-for-omega-3",
+     "text": "Get omega-3 from a spoonful of ground flaxseed daily instead of capsules.",
+     "detail": "Processed foods lack omega-3, and an imbalance risks depressive symptoms. Whole seeds don't get digested; keep an opened pack in the fridge for no more than four months.",
+     "refs": [
+      381,
+      382,
+      383
+     ],
+     "page": 121
+    },
+    {
+     "slug": "b12-for-vegans",
+     "text": "If you skip animal products, get B12 from nutritional yeast or nori.",
+     "detail": "Plants don't provide B12, and the gut's own B12 isn't absorbed in time. Deficiency can cause mood swings and lethargy, and you can't overeat B12.",
+     "refs": [
+      405,
+      406,
+      407,
+      409,
+      410,
+      411,
+      420,
+      421
+     ],
+     "page": 127
+    },
+    {
+     "slug": "whole-foods-over-pills",
+     "text": "Choose whole foods over isolated pills like turmeric capsules or caffeine tablets.",
+     "detail": "We don't always know which combination of compounds produces a food's benefit, so a capsule or pure caffeine may miss what the whole root or coffee provides.",
+     "refs": [],
+     "page": 132
+    }
+   ]
+  },
+  {
+   "slug": "what-to-limit",
+   "part": 2,
+   "title": "Sugar, salt and alcohol",
+   "blurb": "How to cut the white and sweet poisons, refined food and alcohol, and why your taste buds will thank you within weeks.",
+   "points": [
+    {
+     "slug": "put-away-the-saltshaker",
+     "text": "Put away the saltshaker, since most foods already contain enough salt.",
+     "detail": "Salt deficiency is almost impossible, while excess sodium leads to hypertension. An Amazon tribe that adds no salt keeps a stable 128/86 blood pressure into old age.",
+     "refs": [
+      332,
+      333,
+      334,
+      335
+     ],
+     "page": 108
+    },
+    {
+     "slug": "canned-goods-sodium-rule",
+     "text": "Buy canned goods only if sodium in milligrams is below ten times the calories.",
+     "detail": "Always read labels; in the US and Canada they accurately show protein, fat, carbs, calories and sodium.",
+     "refs": [
+      337
+     ],
+     "page": 109
+    },
+    {
+     "slug": "cut-sugar",
+     "text": "Cut sugar as much as possible and look up how much hides in your staples.",
+     "detail": "Sugar is highly addictive and added to almost everything; ketchup can be up to 23% sugar, turning a steak into meat with sugar.",
+     "refs": [
+      338,
+      340,
+      343
+     ],
+     "page": 110
+    },
+    {
+     "slug": "choose-whole-wheat",
+     "text": "Choose whole-wheat bread over white, because the husks hold the nutrients.",
+     "detail": "White flour strips the grain shells. Good bread has at least 2 g of fiber per 10 g of carbohydrates, and more is better.",
+     "refs": [
+      347
+     ],
+     "page": 112
+    },
+    {
+     "slug": "less-processed-is-better",
+     "text": "Eat foods as unprocessed as possible, like the whole apple instead of its sugar.",
+     "detail": "Fructose extracted from an apple spikes blood sugar fast, but the same fructose eaten with the apple's fiber and peel doesn't.",
+     "refs": [
+      348
+     ],
+     "page": 112
+    },
+    {
+     "slug": "cravings-fade-in-weeks",
+     "text": "Cut back on sugar and salt, and within a couple of weeks you'll stop craving them.",
+     "detail": "Taste buds recalibrate, and gut bacteria that feed on sugar push the brain to want more. Eat more vegetables and you'll start craving vegetables.",
+     "refs": [
+      352
+     ],
+     "page": 113
+    },
+    {
+     "slug": "spices-instead-of-salt",
+     "text": "Replace salt and sugar with spices, which you can't overeat.",
+     "detail": "Buy unfamiliar spices by nose and in bulk, and season with black pepper and garlic powder instead of salt. Spicy seasonings have no proven link to ulcers.",
+     "refs": [
+      384,
+      385
+     ],
+     "page": 114
+    },
+    {
+     "slug": "quit-alcohol",
+     "text": "Quit alcohol; no study shows its benefits outweigh its harm.",
+     "detail": "Alcohol speeds aging and causes premature wrinkles. Red wine's antioxidants are easier to get from other foods, such as black grapes.",
+     "refs": [
+      520,
+      521,
+      522,
+      523
+     ],
+     "page": 139
+    }
+   ]
+  },
+  {
+   "slug": "what-to-eat-and-drink",
+   "part": 2,
+   "title": "What to eat and drink",
+   "blurb": "A short list of cheap, research-backed daily foods and drinks, from nuts and broccoli to coffee and tea, with simple ways to fit them into everyday meals.",
+   "points": [
+    {
+     "slug": "daily-staples-list",
+     "text": "Build your days around cheap staples: nuts, berries, crucifers, legumes, flaxseed and spices.",
+     "detail": "Drawn mostly from Michael Greger's How Not to Die, keeping only research-backed items: a handful of nuts, berries, a cup of crucifers, flaxseed, legumes. The doses are modest; variety matters most.",
+     "refs": [
+      356
+     ],
+     "page": 115
+    },
+    {
+     "slug": "limit-brazil-nuts",
+     "text": "Limit Brazil nuts to about one a week.",
+     "detail": "In moderation they won't harm you, but eating them daily can build up selenous acid, which is toxic in large doses.",
+     "refs": [
+      362,
+      363
+     ],
+     "page": 117
+    },
+    {
+     "slug": "pistachios-for-sleep",
+     "text": "Eat pistachios one to two hours before bed, not in the morning.",
+     "detail": "Twelve pistachios contain roughly two milligrams of melatonin, which promotes sleep; the author uses them to adjust to new time zones.",
+     "refs": [
+      364,
+      365
+     ],
+     "page": 118
+    },
+    {
+     "slug": "daily-cup-of-broccoli",
+     "text": "Eat at least a cup of broccoli or other cruciferous vegetables a day.",
+     "detail": "Cruciferous vegetables are correlated with longer life expectancy and lower risk of several cancers.",
+     "refs": [
+      368
+     ],
+     "page": 119
+    },
+    {
+     "slug": "frozen-is-fine",
+     "text": "Buy frozen vegetables and berries; they can beat fresh ones on nutrients.",
+     "detail": "Freezing right after harvest preserves vitamins that fresh produce loses in transit. Sprinkle mustard powder on frozen broccoli while cooking to unlock its nutrients.",
+     "refs": [
+      371,
+      372
+     ],
+     "page": 120
+    },
+    {
+     "slug": "daily-turmeric",
+     "text": "Add a teaspoon of bulk turmeric to your food every day.",
+     "detail": "Turmeric lowers blood pressure and prolongs life with no side effects. Find a source free of cadmium and lead, and skip the expensive capsules.",
+     "refs": [
+      373,
+      374,
+      375,
+      376,
+      377
+     ],
+     "page": 120
+    },
+    {
+     "slug": "legumes-for-protein",
+     "text": "Make legumes your cheapest source of fiber and protein; the gas fades within weeks.",
+     "detail": "Gut flora adapts to legumes in a week or two. The bigger gas culprit is dairy, which most people can't digest properly.",
+     "refs": [
+      386,
+      387,
+      388
+     ],
+     "page": 123
+    },
+    {
+     "slug": "protein-per-kilogram",
+     "text": "Aim for about one gram of protein per kilogram of body weight daily.",
+     "detail": "That's enough for an ordinary person who isn't a bodybuilder; with two meals a day, the author aims to hit the weekly total.",
+     "refs": [
+      389
+     ],
+     "page": 123
+    },
+    {
+     "slug": "sweet-potatoes-over-potatoes",
+     "text": "Swap regular potatoes for sweet potatoes.",
+     "detail": "Sweet potatoes have more nutrients and antioxidants and a lower glycemic index. In Okinawa, home to the most centenarians, they made up to 60% of the diet.",
+     "refs": [
+      393,
+      394
+     ],
+     "page": 124
+    },
+    {
+     "slug": "pick-colorful-produce",
+     "text": "Pick the most brightly colored fruits, berries and vegetables, and eat the peel.",
+     "detail": "Antioxidants give produce its color and sit in the peel. Berries are loaded with them and low in calories: a kilogram of strawberries is about 350.",
+     "refs": [
+      395,
+      427,
+      428
+     ],
+     "page": 125
+    },
+    {
+     "slug": "fry-with-avocado-oil",
+     "text": "Steam when you can, and fry with high-smoke-point avocado oil, not olive oil.",
+     "detail": "Oil heated past its smoke point burns and produces carcinogens; keep olive oil for salads.",
+     "refs": [
+      403,
+      404
+     ],
+     "page": 126
+    },
+    {
+     "slug": "half-mushroom-a-day",
+     "text": "Eat about half a white mushroom a day.",
+     "detail": "Just three and a half mushrooms a week is enough to significantly reduce the risk of breast cancer in women.",
+     "refs": [
+      422,
+      423
+     ],
+     "page": 128
+    },
+    {
+     "slug": "vinegar-in-dishes",
+     "text": "Add a tablespoon of vinegar to your daily dishes, but never drink it straight.",
+     "detail": "Vinegar helps control high blood sugar and reduces cancer risk; drunk straight it could burn your esophagus.",
+     "refs": [
+      430
+     ],
+     "page": 129
+    },
+    {
+     "slug": "fruit-on-your-desk",
+     "text": "Eat fruit without restriction and keep a plate of it on your desk.",
+     "detail": "Fructose only slightly raises blood sugar. Eat the whole fruit or blend a smoothie rather than drinking juice, which is usually concentrate with water and sugar and lacks fiber.",
+     "refs": [
+      431,
+      432,
+      441,
+      442
+     ],
+     "page": 130
+    },
+    {
+     "slug": "dates-as-candy",
+     "text": "Eat dates as natural candy when you're quitting sugar.",
+     "detail": "Dates are sweet yet don't significantly raise blood sugar; eating them daily can reduce the probability of heart disease. Chopped into a berry-cocoa smoothie, they taste like chocolate chips.",
+     "refs": [
+      449,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455
+     ],
+     "page": 131
+    },
+    {
+     "slug": "up-to-four-coffees",
+     "text": "Drink up to four cups of coffee a day, before noon.",
+     "detail": "Umbrella meta-analyses found up to four cups bring only benefits. Prefer filtered coffee over instant, which is sweeteners, colorants and extract.",
+     "refs": [
+      465,
+      466,
+      474,
+      475
+     ],
+     "page": 132
+    },
+    {
+     "slug": "drink-water-by-thirst",
+     "text": "Drink water as much as you feel like, with no daily quota, and never dry-fast.",
+     "detail": "There have been fatal cases of overhydration, and dry fasting can thicken blood. Skip sugary 'vitamin water' and don't drink distilled water, which can wash out minerals.",
+     "refs": [
+      483,
+      484,
+      485,
+      486
+     ],
+     "page": 133
+    },
+    {
+     "slug": "unsweetened-tea",
+     "text": "Drink tea freely, without sugar, and switch to caffeine-free tea after noon.",
+     "detail": "Tea is rich in antioxidants. With sugar every tea tastes the same; try cold-brewing green or white tea with fruit in the fridge overnight.",
+     "refs": [
+      487,
+      488,
+      489,
+      490,
+      491,
+      492
+     ],
+     "page": 134
+    },
+    {
+     "slug": "overnight-oats",
+     "text": "Make overnight oats to cover most daily essentials in one meal.",
+     "detail": "Mix oats, plant milk, a teaspoon each of turmeric, cinnamon and ground flaxseed, plus nuts, dried fruit and berries, and refrigerate overnight.",
+     "refs": [],
+     "page": 135
+    }
+   ]
+  }
+ ]
+}
